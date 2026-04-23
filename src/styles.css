@@ -1,1 +1,8 @@
-/* You can add global styles to this file, and also import other style files */
+:root{
+    --cor-fundo-um: #B3CFF2;
+    --cor-fundo-dois: #212B7D;
+    --cor-destaque: #214DA6;
+    --cor-detalhes: #f2f2f2;
+    --cor-detalhes-azul: #8BADD9;
+    --cor-fundo-intermediario: #6382bf;
+}

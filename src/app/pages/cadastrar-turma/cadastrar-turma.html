@@ -1,0 +1,62 @@
+<div class="topo">
+    <div class="topo-escrita">
+        <h2>Adicione uma Turms</h2>
+    </div>
+    <div class="topo-botao">
+        <app-botao-voltar></app-botao-voltar>
+    </div>
+</div>
+
+<div class="container-centro">
+    <div class="container">
+        <div class="container-icon">
+            <mat-icon>group_add</mat-icon>
+        </div>
+        <div class="container-info">
+            <div class="lado-esquero">
+                <p>Série:</p>
+                <mat-form-field>
+                    <mat-select>
+                        <mat-option value="um">Primeiro ano</mat-option>
+                        <mat-option value="dois">Segundo ano</mat-option>
+                        <mat-option value="tres">Terceiro ano</mat-option>
+                        <mat-option value="quatro">Quarto ano</mat-option>
+                        <mat-option value="cinco">Quinto ano</mat-option>
+                        <mat-option value="seis">Sexto ano</mat-option>
+                        <mat-option value="sete">Sétimo ano</mat-option>
+                        <mat-option value="oito">Oitavo ano</mat-option>
+                        <mat-option value="nove">Nono ano</mat-option>
+                        <mat-option value="dez">Primeiro ano E.M.</mat-option>
+                        <mat-option value="onze">Segundo ano E.M.</mat-option>
+                        <mat-option value="doze">Terceiro ano E.M.</mat-option>
+                    </mat-select>
+                </mat-form-field>
+                <br>
+                <p>Turno:</p>
+                <mat-form-field>
+                    <mat-select>
+                        <mat-option value="um">Manhã</mat-option>
+                        <mat-option value="dois">Tarde</mat-option>
+                        <mat-option value="tres">Noite</mat-option>
+                        <mat-option value="quatro">Integral</mat-option>
+                    </mat-select>
+                </mat-form-field>
+            </div>
+            <div class="lado-direito">
+                <p>Quantidade de Alunos:</p>
+                <mat-form-field>
+                    <input matInput type="number">
+                </mat-form-field>
+                <br>
+                <p>Professor Responsável:</p>
+                <mat-form-field>
+                    <input matInput type="text">
+                </mat-form-field>
+            </div>
+            <div class="botao-container">
+                <app-botao-confirmar texto="Confirmar"></app-botao-confirmar>
+            </div>
+        </div>
+
+    </div>
+</div>

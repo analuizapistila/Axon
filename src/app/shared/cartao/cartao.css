@@ -1,0 +1,19 @@
+:host{
+  width: 20%;
+  display: block;
+  .azul{
+    background-color: var(-cor-destaque);
+  }
+  .circulo{
+    background-color: var(--cor-detalhes-azul);
+    border-radius: 100%;
+    width: 40%;
+    
+  }
+  .cinza{
+    background-color: gray;
+  }
+  .azul{
+    background-color: blue;
+  }
+}

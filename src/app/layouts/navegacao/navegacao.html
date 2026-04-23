@@ -1,0 +1,60 @@
+<mat-drawer-container class="container">
+
+  <mat-drawer mode="side" opened class="sidenav">
+    <div class="sidenav-container">
+      
+      <div class="sidenav-container">
+        <div class="caixa-imagem">
+          <img src="assets/imagens/Group 1.png" class="logo">
+        </div>
+
+        <nav>
+          <div class="links">
+            <div class="link" routerLink="home-p" routerLinkActive="link-ativo">
+              <mat-icon> bar_chart</mat-icon>
+              <span>Inicio</span>
+            </div>
+
+            <div class="link" routerLink="turmas" routerLinkActive="link-ativo">
+              <mat-icon>book</mat-icon>
+              <span>Turmas</span>
+            </div>
+
+            <div class="link" routerLink="historico" routerLinkActive="link-ativo">
+              <mat-icon>assignment</mat-icon>
+              <span>Hitórico</span>
+            </div>
+          </div>
+
+        </nav>
+        </div>
+
+          <div class="espaco"></div>
+
+          <div class="footer-1">
+            <div class="footer-caixa">
+              <div class="icon-texto"  routerLink="minha-conta" routerLinkActive="link-ativo-sem-cor">
+                <mat-icon>person</mat-icon>
+                <span>Minha Conta</span><br>
+              </div>
+
+              <div class="icon-texto" routerLink="fazendo-logout" routerLinkActive="link-ativo-sem-cor">
+                <mat-icon>first_page</mat-icon>
+                <span>Sair</span>
+              </div>
+            </div>
+
+            <hr>
+            <div class="footer-fim">
+              <div class="footer-p">
+                <p>&copy;2026 todos os direitos reservados a Axon</p>
+              </div>
+            </div>
+          </div>
+      </div>
+    
+  </mat-drawer>
+  <div class="sidenav-content">
+    <router-outlet></router-outlet>
+  </div>
+</mat-drawer-container>

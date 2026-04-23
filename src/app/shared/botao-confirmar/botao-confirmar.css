@@ -1,0 +1,5 @@
+.botao{
+    width: 100%;
+    background-color: var(--cor-destaque);
+    color: var(--cor-detalhes);
+}
